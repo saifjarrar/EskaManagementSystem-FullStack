@@ -1,6 +1,22 @@
-# Eska Management System
+# ESKA Management System
 
-A consolidated full-stack repository for the **Eska Management System**, built with **Angular 22** and **ASP.NET Core**. The applications are included as Git submodules, so each original repository and its complete commit history remains independent.
+A consolidated full-stack repository for the **ESKA Management System**, built with **Angular 22** and **ASP.NET Core**. The applications are included as Git submodules, so each original repository and its complete commit history remains independent.
+
+<p align="center">
+  <img src="docs/images/eska-banner.jpg" alt="ESKA Management System — project banner" width="100%">
+</p>
+
+## Application preview
+
+The following captures are from the running application. Personal and company contact details have been blurred for public sharing.
+
+| Dashboard | My Profile |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.jpg) | ![My Profile](docs/screenshots/profile.jpg) |
+
+### Company management
+
+![Companies](docs/screenshots/companies.jpg)
 
 ## Repository structure
 
@@ -8,7 +24,9 @@ A consolidated full-stack repository for the **Eska Management System**, built w
 EskaManagementSystem-FullStack/
 ├── frontend/              # Git submodule: Angular 22 application
 ├── backend/               # Git submodule: ASP.NET Core Web API
-├── docs/screenshots/      # Real application screenshots
+├── docs/
+│   ├── images/            # Project artwork
+│   └── screenshots/       # Application screenshots
 ├── .gitmodules
 └── README.md
 ```
@@ -86,21 +104,6 @@ Build the frontend:
 ```bash
 npm run build
 ```
-
-## Screenshots
-
-Actual UI screenshots can be added to `docs/screenshots/` and embedded here. Recommended captures:
-
-| Screen | Suggested filename |
-|---|---|
-| Login | `login.png` |
-| Dashboard | `dashboard.png` |
-| User management | `users.png` |
-| Groups and members | `groups.png` |
-| Profile | `profile.png` |
-| Reports | `reports.png` |
-
-The source repositories currently do not include screenshot assets. No fabricated screenshots are presented as real application captures. Avoid screenshots containing real user data, tokens, or other sensitive information.
 
 ## Original repositories
 
