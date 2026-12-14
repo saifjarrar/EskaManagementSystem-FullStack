@@ -1,0 +1,13 @@
+**/node_modules/
+**/dist/
+**/coverage/
+**/bin/
+**/obj/
+**/.vs/
+**/.idea/
+**/.angular/
+.env
+.env.*
+!.env.example
+**/appsettings.Local.json
+**/secrets.json
