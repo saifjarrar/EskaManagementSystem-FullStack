@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/saifjarrar/EskaManagementSystem.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/saifjarrar/EskaManagementSystemApi.git
