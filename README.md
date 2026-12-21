@@ -8,15 +8,50 @@ A consolidated full-stack repository for the **ESKA Management System**, built w
 
 ## Application preview
 
-The following captures are from the running application. Personal and company contact details have been blurred for public sharing.
+These screenshots show the [redesigned Angular frontend](https://github.com/saifjarrar/EskaManagementSystem/tree/e9dce4fecabedec92b9fb5a398b41063a10b54a7) running with sample data. All names and counts are fictional. Email and phone fields contain only placeholders.
 
-| Dashboard | My Profile |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.jpg) | ![My Profile](docs/screenshots/profile.jpg) |
-
-### Company management
-
-![Companies](docs/screenshots/companies.jpg)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Sign in</strong><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/login-dark.jpg">
+        <img src="docs/screenshots/login.jpg" alt="ESKA sign-in form with empty email and password fields beside the mountain illustration" width="100%">
+      </picture>
+      <br>
+      <a href="docs/screenshots/login.jpg">Light</a> · <a href="docs/screenshots/login-dark.jpg">Dark</a>
+    </td>
+    <td width="50%" align="center">
+      <strong>Dashboard</strong><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dashboard-dark.jpg">
+        <img src="docs/screenshots/dashboard.jpg" alt="Workspace totals and shortcuts for users, groups, companies and reports" width="100%">
+      </picture>
+      <br>
+      <a href="docs/screenshots/dashboard.jpg">Light</a> · <a href="docs/screenshots/dashboard-dark.jpg">Dark</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>My profile</strong><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/profile-dark.jpg">
+        <img src="docs/screenshots/profile.jpg" alt="Demo account status and group memberships with contact details masked" width="100%">
+      </picture>
+      <br>
+      <a href="docs/screenshots/profile.jpg">Light</a> · <a href="docs/screenshots/profile-dark.jpg">Dark</a>
+    </td>
+    <td width="50%" align="center">
+      <strong>Companies</strong><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/companies-dark.jpg">
+        <img src="docs/screenshots/companies.jpg" alt="Searchable company directory with sample records and masked contact details" width="100%">
+      </picture>
+      <br>
+      <a href="docs/screenshots/companies.jpg">Light</a> · <a href="docs/screenshots/companies-dark.jpg">Dark</a>
+    </td>
+  </tr>
+</table>
 
 ## Repository structure
 
