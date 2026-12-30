@@ -6,9 +6,23 @@ A consolidated full-stack repository for the **ESKA Management System**, built w
   <img src="docs/images/eska-banner.jpg" alt="ESKA Management System — project banner" width="100%">
 </p>
 
+## [Explore the interactive demo](https://saifjarrar.github.io/EskaManagementSystem-FullStack/)
+
+Switch roles in the preview bar to see how the same workspace changes.
+
+| Role | Try this |
+| --- | --- |
+| ESKA | Open Reports and filter users by company. |
+| Admin | Search users and inspect group members within one company. |
+| Normal | Open the personal profile and review assigned groups. |
+
+The preview runs entirely in your browser with fictional data. It cannot send emails or change staff records. No sign-in is required.
+
+[GitHub Actions](.github/workflows/demo.yml) checks both pinned projects and publishes only the static demo after the checks pass on main.
+
 ## Application preview
 
-These screenshots show the [redesigned Angular frontend](https://github.com/saifjarrar/EskaManagementSystem/tree/e9dce4fecabedec92b9fb5a398b41063a10b54a7) running with sample data. All names and counts are fictional. Email and phone fields contain only placeholders.
+These screenshots show the [redesigned Angular frontend](frontend) running with sample data. All names and counts are fictional. Email and phone fields contain only placeholders.
 
 <table>
   <tr>
@@ -134,9 +148,10 @@ npm ci
 npm start
 ```
 
-Build the frontend:
+Run the tests and build the frontend:
 
 ```bash
+npm test -- --watch=false
 npm run build
 ```
 
